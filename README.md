@@ -1,8 +1,8 @@
 # Buddypal
 
-[![Watch the Buddypal promo (1:44)](images/promo.jpg)](https://github.com/eLiidyr/buddypal/releases/tag/promo-2026-11-29)
+https://github.com/user-attachments/assets/af590df1-ca58-4c4b-b3fb-536010d3b57d
 
-**[Watch the promo](https://github.com/eLiidyr/buddypal/releases/tag/promo-2026-11-29)** (1:44, 1080p60): Launcher · Autopilot · Navigation · GearSwap · Multibox.
+**The promo** (1:44): Launcher · Autopilot · Navigation · GearSwap · Multibox.
 Some features in the video are still in testing; the [Coming soon](https://github.com/eLiidyr/buddypal/wiki/Coming-Soon)
 page says where each one stands.
 
