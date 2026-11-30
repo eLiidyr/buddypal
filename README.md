@@ -1,6 +1,6 @@
 # Buddypal
 
-https://github.com/user-attachments/assets/af590df1-ca58-4c4b-b3fb-536010d3b57d
+https://github.com/user-attachments/assets/6a79b6b3-da4e-4f93-89b0-42366e1a751a
 
 **The promo** (1:44): Launcher · Autopilot · Navigation · GearSwap · Multibox.
 Some features in the video are still in testing; the [Coming soon](https://github.com/eLiidyr/buddypal/wiki/Coming-Soon)
